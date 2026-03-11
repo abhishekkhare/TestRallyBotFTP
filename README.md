@@ -6,3 +6,4 @@
   2. Click `...`
 - **Actual Behavior:** Bot crashed/ignored command.
 - **Error Log:** `[Paste error here]`
+basic edit 1
